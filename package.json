@@ -1,5 +1,5 @@
 {
-  "name": "queue-js",
+  "name": "queue-ds-js",
   "version": "1.0.0",
   "description": "Queue data structure Implemented in JS",
   "main": "index.js",

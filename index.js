@@ -1,1 +1,3 @@
-module.exports=require("./queue");
+const Queue=require("./queue");
+
+module.exports=Queue;

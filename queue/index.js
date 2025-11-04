@@ -4,7 +4,7 @@ class Queue{
         this.dataStructure=new DoublyLinkList();
     }
 
-    inqueue(element){
+    enqueue(element){
         this.dataStructure.addToEnd(element);
     }
     dequeue(){
