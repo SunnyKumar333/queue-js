@@ -1,0 +1,29 @@
+{
+  "name": "queue-js",
+  "version": "1.0.0",
+  "description": "Queue data structure Implemented in JS",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SunnyKumar333/queue-js.git"
+  },
+  "keywords": [
+    "queue-js",
+    "queue",
+    "queue",
+    "data",
+    "structure"
+  ],
+  "author": "Sunny Kumar",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/SunnyKumar333/queue-js/issues"
+  },
+  "homepage": "https://github.com/SunnyKumar333/queue-js#readme",
+  "dependencies": {
+    "linklist-ds-js": "^1.0.0"
+  }
+}
